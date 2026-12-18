@@ -26,7 +26,6 @@ melambangkan minuman Thai Tea, sedangkan warna hijau pada bagian daun
 memberikan kesan segar dan alami. Tulisan "Kasireen" menggunakan warna hitam
 agar terlihat tegas dan mudah dibaca, sementara kata "Aja!" berwarna kuning untuk
 memberikan kesan ceria dan menarik.
-<p align="center>
-  <img src="IMG_20261218_123442.JPG" width="350">
+<p align="center><img Src="IMG_20261218_123442.JPG" width="350">
 ○ Fungsi Perlindungan: Mencegah pengembang lain membuat aplikasi kasir serupa
 dengan nama atau logo yang membingungkan konsumen.
